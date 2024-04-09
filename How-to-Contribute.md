@@ -39,6 +39,12 @@ Nest.js is a framework that can be run directly without building, but you can st
 pnpm build
 ```
 
+If you add to or modify .prisma files, you need to recompile the Prisma client with the following command:
+
+```bash
+pnpm build-prisma
+```
+
 ### Running
 
 For development, you can run the app with the following command:
