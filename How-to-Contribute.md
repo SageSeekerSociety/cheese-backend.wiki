@@ -96,3 +96,17 @@ There are several tools to ensure the quality of the codebase, such as linters, 
 7. **Review code**: Ask a colleague to review your code. Make sure the code follows the best practices and conventions of the language and framework you are using. Make sure the code is clean, readable, and maintainable.
 
 8. **Merge `dev` into your branch**: After the review, merge the `dev` branch into your branch to resolve any conflicts. Be very careful, and make sure the code still works as expected.
+
+## VSCode Environment
+
+We recommend you to use VSCode to develop this app. We strongly recommend you to install the following extensions as a basic development environment:
+
+[Prisma Import](https://marketplace.visualstudio.com/items?itemName=ajmnz.prisma-import) to help you view and edit the Prisma schema file. Do not use the official Prisma extension, because it does not support the prisma-import syntax, which is used in our project.
+
+In addition, you can install the following extensions for better development experience. However, they are not necessary, and you can choose alternatives if you like.
+
+[Git Extension Pack](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack) to help you manage the git repository.
+
+[JavaScript and TypeScript Nightly](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next&ssr=false#qna) for better TypeScript language support.
+
+[vscode-openapi-viewer](https://marketplace.visualstudio.com/items?itemName=AndrewButson.vscode-openapi-viewer) to help you view the OpenAPI document.
