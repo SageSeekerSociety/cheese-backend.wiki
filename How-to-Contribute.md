@@ -1,5 +1,7 @@
 # Contributing to cheese-backend
 
+👍🎉 Hi, thanks for taking the time to contribute! 🎉👍
+
 ## Prerequisites
 
 After cloning this repository, you need to install the necessary tools and dependencies. We recommend using the development container, while you can also install the tools and dependencies manually.
@@ -75,13 +77,23 @@ With the commands above, all tests, including e2e tests and unit tests, will be 
 
 ### Debugging
 
+### VSCode Extensions
+
+VSCode has a rich ecosystem of extensions that can help you debug the app. We've included a list of recommended extensions in the development container configuration:
+
+- [Prisma Import](https://marketplace.visualstudio.com/items?itemName=ajmnz.prisma-import) to help you view and edit the Prisma schema file. Do not use the official Prisma extension, because it does not support the prisma-import syntax, which is used in our project.
+
+- [Git Extension Pack](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack) to help you manage the git repository.
+
+- [vscode-openapi-viewer](https://marketplace.visualstudio.com/items?itemName=AndrewButson.vscode-openapi-viewer) to help you view the OpenAPI document.
+
 ## Work Branches
 
 The development workflow is based on the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). The repository has two main branches: `main` and `dev`. The `main` branch is the production branch, and the `dev` branch is the development branch. All feature branches should be created from the `dev` branch and merged back into the `dev` branch.
 
 There are several tools to ensure the quality of the codebase, such as linters, formatters, git hooks, and CI/CD pipelines. However, it is more important to truly get into the habit of these kinds of workflows and practices, as they are essential for a smooth development process:
 
-1. **Create a issue**: Before starting any work, create an issue in the repository. This issue should describe the feature or bug you are working on and should be assigned to you.
+1. **Create a issue**: Always work on a feature or bug fix that is associated with an issue. If there is no issue for the work you are doing, create an issue first and then work on the issue.
 
 2. **Create a branch**: Checkout a new branch from the `dev` branch with a descriptive name. For example, if you are working on a feature to add user authentication, you can name the branch `feat/user-auth`.
 
@@ -93,20 +105,6 @@ There are several tools to ensure the quality of the codebase, such as linters, 
 
 6. **Create a pull request**: Once you have completed the work, create a pull request from your branch to the `dev` branch. The pull request should reference the issue you are working on and should include a detailed description of the changes.
 
-7. **Review code**: Ask a colleague to review your code. Make sure the code follows the best practices and conventions of the language and framework you are using. Make sure the code is clean, readable, and maintainable.
+7. **Review code**: Ask a colleague to review your code. Respect the reviewer's suggestions and make the necessary changes. Make sure the code is clean, readable, and follows the best practices and conventions.
 
-8. **Merge `dev` into your branch**: After the review, merge the `dev` branch into your branch to resolve any conflicts. Be very careful, and make sure the code still works as expected.
-
-## VSCode Environment
-
-We recommend you to use VSCode to develop this app. We strongly recommend you to install the following extensions as a basic development environment:
-
-[Prisma Import](https://marketplace.visualstudio.com/items?itemName=ajmnz.prisma-import) to help you view and edit the Prisma schema file. Do not use the official Prisma extension, because it does not support the prisma-import syntax, which is used in our project.
-
-In addition, you can install the following extensions for better development experience. However, they are not necessary, and you can choose alternatives if you like.
-
-[Git Extension Pack](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack) to help you manage the git repository.
-
-[JavaScript and TypeScript Nightly](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next&ssr=false#qna) for better TypeScript language support.
-
-[vscode-openapi-viewer](https://marketplace.visualstudio.com/items?itemName=AndrewButson.vscode-openapi-viewer) to help you view the OpenAPI document.
+8. **Merge `dev` into your branch**: After the review, merge the `dev` branch into your branch and resolve any conflicts to ensure that your branch is up to date with the latest changes in the `dev` branch. Be very careful not to lose any changes, and the code still works as expected.
